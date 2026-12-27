@@ -1,17 +1,21 @@
-👋 Hi, I'm Tunay Yıldız
+# Hi there, I'm Tunay Yıldız 👋
 
-💻 I'm a developer focusing on building robust back-end systems with PHP and C# ASP.NET.
-🌍 My interests lie in full-stack web development, database architecture, and Machine Learning.
-📚 Currently, I'm building a comprehensive Rent-a-Car web application featuring an MVC-like architecture, a full admin dashboard with data visualization, map-based vehicle search, and a complete reservation system.
+Management Information Systems graduate & Full-Stack / Mobile Developer based in Bursa, Türkiye. I focus on building clean, scalable web and mobile applications, as well as data-driven business intelligence solutions.
 
-🧰 Technologies & Tools
+- 🎓 B.Sc. in **Management Information Systems** (Dokuz Eylül University)
+- 🔭 Currently working on **Vaha**  and finalizing **AscendFit** (cross-platform fitness & macro tracking app)
+- 👯 Open to collaborating on **ASP.NET Core, React, and Flutter** projects
+- 📫 Reach me at: **[tunayylz22@gmail.com]** | 
 
-Backend: PHP, C# (.NET Core, ASP.NET MVC), SQL (MySQL, MS SQL Server)
+---
 
-Frontend: JavaScript, AJAX, Fetch API, HTML5, CSS3, Bootstrap
+## 🛠️ Tech Stack
 
-
-Tools & Design: Git, Composer, Canva
+- **Backend:** C#, ASP.NET Core, Entity Framework Core, Clean & Onion Architecture, Python (FastAPI, NumPy), PHP
+- **Frontend:** React, TypeScript, Next.js, Vite
+- **Mobile:** Dart, Flutter, Firebase
+- **Database & BI:** SQL Server, PostgreSQL, MySQL, Power BI
+- **Tools & CMS:** Git, WordPress, Joomla
 ---
 
 ### 📫 Connect with me
